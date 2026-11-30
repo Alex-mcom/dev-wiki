@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Утилиты/git/Коммиты.md",
+                "file": "Утилиты/git/02-commits-history.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Коммиты"
+              "title": "02-commits-history"
             }
           },
           {
@@ -28,12 +28,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Утилиты/git/Удалённый репозиторий.md",
+                "file": "Утилиты/git/04-remotes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Удалённый репозиторий"
+              "title": "04-remotes"
+            }
+          },
+          {
+            "id": "206f6934b8fe6f6d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Утилиты/git/01-basics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01-basics"
             }
           },
           {
@@ -42,16 +56,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Утилиты/git/Ветки.md",
+                "file": "Утилиты/git/03-branches.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ветки"
+              "title": "03-branches"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       },
       {
         "id": "d303775a0479071b",
@@ -64,7 +78,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Утилиты/git/Удалённый репозиторий.md",
+                "file": "Утилиты/git/03-branches.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -228,17 +242,20 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "fc77b0a85bd0dc4f",
+  "active": "d9d3d4ac3fdf217d",
   "lastOpenFiles": [
-    "Утилиты/git/Коммиты.md",
-    "Утилиты/git/Удалённый репозиторий.md",
+    "Утилиты/git/06-workflow.md",
+    "Утилиты/git/01-basics.md",
+    "Утилиты/git/05-undo.md",
+    "Утилиты/git/04-remotes.md",
+    "Утилиты/git/02-commits-history.md",
+    "Утилиты/git/03-branches.md",
     "C/stdio.h.md",
     "C/string.h.md",
     "projects/C3/sprintf.md",
     "C/IEEE 754.md",
     "C/Управление памятью.md",
     "C/check.h.md",
-    "Утилиты/git/Ветки.md",
     "Утилиты/git",
     "_docker.md",
     "C/Сборка программы.md",
@@ -256,9 +273,6 @@
     "C/Операции и операторы.md",
     "C/stdarg.h.md",
     "Утилиты/make.md",
-    "Утилиты/gcov.md",
-    "projects/C3/string.h.md",
-    "C/Работа с файлами.md",
     "projects/C3",
     "Утилиты",
     "C/Алгоритмы/Поиск подстрок",
