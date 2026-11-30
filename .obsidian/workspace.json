@@ -79,7 +79,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       },
       {
         "id": "d303775a0479071b",
@@ -92,7 +92,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Утилиты/git/05-undo.md",
+                "file": "Утилиты/git/01-basics.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -256,13 +256,15 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "64d8076d1fc5e0c7",
+  "active": "206f6934b8fe6f6d",
   "lastOpenFiles": [
+    "Утилиты/git/imgs/1_Git_file_statuses.png.webp",
+    "Утилиты/git/imgs",
+    "Утилиты/git/05-undo.md",
     "Утилиты/git/01-basics.md",
     "Утилиты/git/02-commits-history.md",
     "Утилиты/git/03-branches.md",
     "Утилиты/git/06-workflow.md",
-    "Утилиты/git/05-undo.md",
     "Утилиты/git/04-remotes.md",
     "C/stdio.h.md",
     "C/string.h.md",
@@ -286,7 +288,6 @@
     "Утилиты/gcc.md",
     "C/Операции и операторы.md",
     "C/stdarg.h.md",
-    "Утилиты/make.md",
     "projects/C3",
     "Утилиты",
     "C/Алгоритмы/Поиск подстрок",
@@ -294,7 +295,6 @@
     "projects",
     "_templates",
     "dev-wiki",
-    "Новая папка",
     "Снимок экрана 2026-10-20 в 12.45.30.png",
     "Снимок экрана 2026-10-20 в 12.44.13.png",
     "Снимок экрана 2026-10-20 в 12.43.59.png",
