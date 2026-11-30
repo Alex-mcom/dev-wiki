@@ -65,7 +65,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       },
       {
         "id": "d303775a0479071b",
@@ -78,7 +78,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Утилиты/git/03-branches.md",
+                "file": "Утилиты/git/01-basics.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -242,14 +242,14 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "d9d3d4ac3fdf217d",
+  "active": "206f6934b8fe6f6d",
   "lastOpenFiles": [
+    "Утилиты/git/03-branches.md",
     "Утилиты/git/06-workflow.md",
     "Утилиты/git/01-basics.md",
     "Утилиты/git/05-undo.md",
     "Утилиты/git/04-remotes.md",
     "Утилиты/git/02-commits-history.md",
-    "Утилиты/git/03-branches.md",
     "C/stdio.h.md",
     "C/string.h.md",
     "projects/C3/sprintf.md",
