@@ -78,7 +78,8 @@
               "title": "01-basics"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       },
       {
         "id": "d303775a0479071b",
@@ -91,7 +92,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Утилиты/git/02-commits-history.md",
+                "file": "Утилиты/git/04-remotes.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -255,14 +256,14 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "e0d665b3570812e1",
+  "active": "14c326fd10135ed8",
   "lastOpenFiles": [
     "Утилиты/git/01-basics.md",
     "Утилиты/git/04-remotes.md",
+    "Утилиты/git/02-commits-history.md",
     "Утилиты/git/03-branches.md",
     "Утилиты/git/05-undo.md",
     "Утилиты/make.md",
-    "Утилиты/git/02-commits-history.md",
     "Утилиты/git/imgs/1_Git_file_statuses.png.webp",
     "Утилиты/git/imgs",
     "Утилиты/git/06-workflow.md",
