@@ -242,13 +242,13 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "4aa055dc92260c45",
+  "active": "b49ecfd167393753",
   "lastOpenFiles": [
-    "Утилиты/git/04-remotes.md",
     "Утилиты/git/02-commits-history.md",
+    "Утилиты/git/05-undo.md",
+    "Утилиты/git/04-remotes.md",
     "Утилиты/git/03-branches.md",
     "Утилиты/git/01-basics.md",
-    "Утилиты/git/05-undo.md",
     "Утилиты/make.md",
     "Утилиты/git/imgs/1_Git_file_statuses.png.webp",
     "Утилиты/git/imgs",
