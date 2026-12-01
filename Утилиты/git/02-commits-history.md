@@ -315,6 +315,8 @@ git commit -m "Fix memory leak in parser" -m "Free the pattern list on every exi
 
 Первый `-m` задаёт заголовок, следующие — абзацы тела.
 
+### Ленивый коммит
+
 ```bash
 git commit -a -m "Update greeting"
 ```
