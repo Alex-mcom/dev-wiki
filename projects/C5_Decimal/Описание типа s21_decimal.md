@@ -72,3 +72,15 @@ static int ShouldRoundUp(
 - `first_discarded_digit` — первая цифра, которую мы удалили. Нужна для определения того, меньше половины остаток или больше.
     
 - `has_nonzero_tail` — проверяет, есть ли ненулевые цифры после первой удалённой. Помогает отличить точную половину от числа, которое чуть больше половины.
+
+
+```c
+int ShouldRoundUp(int last_kept_digit, int first_dropped_digit,
+                  int has_nonzero_tail) {
+  int above_half = first_dropped_digit > 5 ||
+                   (first_dropped_digit == 5 && has_nonzero_tail);
+  int exactly_half = first_dropped_digit == 5 && !has_nonzero_tail;
+
+  return above_half || (exactly_half && last_kept_digit % 2 != 0);
+}
+```
