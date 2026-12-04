@@ -107,7 +107,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 3
       },
       {
         "id": "d303775a0479071b",
@@ -120,7 +120,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "C/Операции и операторы.md",
+                "file": "Утилиты/git/05-undo.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -284,15 +284,15 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "34007af363934853",
+  "active": "4aa055dc92260c45",
   "lastOpenFiles": [
+    "C/Операции и операторы.md",
     "projects/C5_Decimal/Описание типа s21_decimal.md",
     "C/Типы данных.md",
     "C/Указатели.md",
     "projects/C5_Decimal",
     "Утилиты/git/05-undo.md",
     "C/Системы счисления.md",
-    "C/Операции и операторы.md",
     "Утилиты/git/imgs/05_git_revert_range.png",
     "Утилиты/git/imgs/1_Git_file_statuses.png.webp",
     "Утилиты/git/03-branches.md",
