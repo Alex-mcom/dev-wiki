@@ -91,23 +91,9 @@
               "icon": "lucide-file",
               "title": "Описание типа s21_decimal"
             }
-          },
-          {
-            "id": "34007af363934853",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "C/Операции и операторы.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Операции и операторы"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       },
       {
         "id": "d303775a0479071b",
@@ -120,7 +106,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Утилиты/git/05-undo.md",
+                "file": "projects/C5_Decimal/Описание типа s21_decimal.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -284,19 +270,19 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "4aa055dc92260c45",
+  "active": "d55fe521d6d715b5",
   "lastOpenFiles": [
     "C/Операции и операторы.md",
+    "Утилиты/git/02-commits-history.md",
+    "Утилиты/git/05-undo.md",
     "projects/C5_Decimal/Описание типа s21_decimal.md",
     "C/Типы данных.md",
     "C/Указатели.md",
     "projects/C5_Decimal",
-    "Утилиты/git/05-undo.md",
     "C/Системы счисления.md",
     "Утилиты/git/imgs/05_git_revert_range.png",
     "Утилиты/git/imgs/1_Git_file_statuses.png.webp",
     "Утилиты/git/03-branches.md",
-    "Утилиты/git/02-commits-history.md",
     "Утилиты/git/04-remotes.md",
     "Утилиты/git/01-basics.md",
     "Утилиты/make.md",
