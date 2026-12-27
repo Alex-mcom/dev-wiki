@@ -65,62 +65,6 @@
             }
           },
           {
-            "id": "462a0236be8a3551",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "C/Управление памятью.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Управление памятью"
-            }
-          },
-          {
-            "id": "93ff0522dd6b9e7c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "C/stdio.h.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "stdio.h"
-            }
-          },
-          {
-            "id": "bc0132af900b0d83",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "C/stdlib.h.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "stdlib.h"
-            }
-          },
-          {
-            "id": "91069124096957b4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "C/check.h.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "check.h"
-            }
-          },
-          {
             "id": "4aa055dc92260c45",
             "type": "leaf",
             "state": {
@@ -133,37 +77,8 @@
               "icon": "lucide-file",
               "title": "05-undo"
             }
-          },
-          {
-            "id": "f4a6749ef452fddd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "C/Указатели.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Указатели"
-            }
-          },
-          {
-            "id": "d55fe521d6d715b5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "projects/C5_Decimal/Описание типа s21_decimal.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Описание типа s21_decimal"
-            }
           }
-        ],
-        "currentTab": 7
+        ]
       },
       {
         "id": "d303775a0479071b",
@@ -176,7 +91,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "C/check.h.md",
+                "file": "Утилиты/git/02-commits-history.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -340,19 +255,20 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "91069124096957b4",
+  "active": "e0d665b3570812e1",
   "lastOpenFiles": [
-    "C/stdlib.h.md",
-    "C/stdio.h.md",
-    "C/Управление памятью.md",
     "Утилиты/git/04-remotes.md",
     "Утилиты/git/03-branches.md",
+    "Утилиты/git/05-undo.md",
+    "C/Управление памятью.md",
+    "C/stdio.h.md",
+    "C/stdlib.h.md",
+    "projects/C5_Decimal/Описание типа s21_decimal.md",
+    "C/Указатели.md",
+    "C/check.h.md",
     "C/Операции и операторы.md",
     "Утилиты/git/02-commits-history.md",
-    "projects/C5_Decimal/Описание типа s21_decimal.md",
-    "Утилиты/git/05-undo.md",
     "C/Типы данных.md",
-    "C/Указатели.md",
     "projects/C5_Decimal",
     "C/Системы счисления.md",
     "Утилиты/git/imgs/05_git_revert_range.png",
@@ -364,7 +280,6 @@
     "C/string.h.md",
     "projects/C3/sprintf.md",
     "C/IEEE 754.md",
-    "C/check.h.md",
     "Утилиты/git",
     "_docker.md",
     "C/Сборка программы.md",
