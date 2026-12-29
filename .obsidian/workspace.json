@@ -78,7 +78,8 @@
               "title": "05-undo"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       },
       {
         "id": "d303775a0479071b",
@@ -91,7 +92,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Утилиты/git/02-commits-history.md",
+                "file": "Утилиты/git/03-branches.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -255,8 +256,9 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "e0d665b3570812e1",
+  "active": "90c6a98990d5a183",
   "lastOpenFiles": [
+    "Утилиты/git/02-commits-history.md",
     "Утилиты/git/04-remotes.md",
     "Утилиты/git/03-branches.md",
     "Утилиты/git/05-undo.md",
@@ -267,7 +269,6 @@
     "C/Указатели.md",
     "C/check.h.md",
     "C/Операции и операторы.md",
-    "Утилиты/git/02-commits-history.md",
     "C/Типы данных.md",
     "projects/C5_Decimal",
     "C/Системы счисления.md",
